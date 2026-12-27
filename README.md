@@ -35,15 +35,16 @@
 ```
 .
 ├── README.md         # 本文件
-├── exciton-tddft.md  # 讲义正文
+├── exciton-tddft.md  # 目录与第一部分
+├── chapters/         # 第二至第五部分
 ├── LICENSE           # CC BY 4.0 许可全文
 └── .gitignore        # 排除编辑器配置与本地旧版本
 ```
 
 ## 阅读方式
 
-- **在线**：直接点开 [exciton-tddft.md](exciton-tddft.md)。GitHub 支持 LaTeX 公式渲染，但本文公式量大（约 270 个公式块），复杂环境偶有排版偏差。
-- **本地（推荐，公式排版最稳）**：用支持 MathJax/KaTeX 的编辑器打开，例如 VS Code + Markdown Preview Enhanced、Typora、Obsidian。
+- [在线分章阅读](exciton-tddft.md)　共五页，公式编号连续。
+- [下载完整单文件原稿](https://raw.githubusercontent.com/wkpahuwkp98/gw-bse-wannier-lrtddft/558fafa190f626fbe3a8fb467932598346d47ff5/exciton-tddft.md)，可用支持 MathJax 或 KaTeX 的编辑器阅读。
 
 ```bash
 git clone https://github.com/wkpahuwkp98/gw-bse-wannier-lrtddft.git
@@ -52,7 +53,7 @@ git clone https://github.com/wkpahuwkp98/gw-bse-wannier-lrtddft.git
 ## 说明
 
 - 公式编号在全文连续（至 (477)），便于交叉引用与回查。
-- 文末附 **[延伸阅读与原始文献](exciton-tddft.md#延伸阅读与原始文献)**，按主题分组：多体方法、激子理论、Wannier 方程、GW 近似、Bethe–Salpeter 方程、TDDFT、OT-SRSH。这部分由整理者补充，用于回溯方法的原始出处，**并非正文的行内引用**——正文未做文献标注。
+- 文末附 **[延伸阅读与原始文献](chapters/05-lr-tddft.md#延伸阅读与原始文献)**，按主题分组：多体方法、激子理论、Wannier 方程、GW 近似、Bethe–Salpeter 方程、TDDFT、OT-SRSH。这部分由整理者补充，用于回溯方法的原始出处，**并非正文的行内引用**——正文未做文献标注。
 - 讲义为学习整理性质，公式推导与文献信息如与原始出版物不符，以原始文献为准；欢迎提 Issue 指正。
 
 ## 相关仓库
